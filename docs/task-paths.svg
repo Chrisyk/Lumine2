@@ -1,0 +1,36 @@
+<svg width="900" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 442" role="img" aria-labelledby="pathstitle pathsdesc" font-family="DejaVu Sans, sans-serif">
+<title id="pathstitle">Control and review</title><desc id="pathsdesc">The control loop reads the active profile, decodes and guards delivery. A parallel Supervisor reviews evidence and sends a decision back to the loop for validation between decodes.</desc>
+<defs><pattern id="pathsgrid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" stroke="#182a43" fill="none"/></pattern></defs>
+<rect width="600" height="442" rx="16" fill="#081226"/><rect width="600" height="442" rx="16" fill="url(#pathsgrid)"/>
+<text x="150" y="32" fill="#52def5" font-size="16" font-weight="700" text-anchor="middle">01   EACH CAPTURE</text>
+<text x="450" y="32" fill="#ffcf70" font-size="16" font-weight="700" text-anchor="middle">02   ASYNCHRONOUS</text>
+<rect x="20" y="52" width="260" height="70" rx="10" stroke="#52def5" stroke-opacity=".75" fill="#101e34"/><rect x="20" y="52" width="260" height="70" rx="10" fill="#52def5" fill-opacity=".055"/>
+<text x="150" y="81" fill="#52def5" font-size="21" font-weight="700" text-anchor="middle">Control loop</text>
+<text x="150" y="106" fill="#bed1e8" font-size="18" font-weight="400" text-anchor="middle">Check arrivals</text>
+<rect x="320" y="52" width="260" height="70" rx="10" stroke="#ffcf70" stroke-opacity=".75" fill="#101e34"/><rect x="320" y="52" width="260" height="70" rx="10" fill="#ffcf70" fill-opacity=".055"/>
+<text x="450" y="81" fill="#ffcf70" font-size="21" font-weight="700" text-anchor="middle">Supervisor</text>
+<text x="450" y="106" fill="#bed1e8" font-size="18" font-weight="400" text-anchor="middle">Review a snapshot</text>
+<rect x="20" y="162" width="260" height="70" rx="10" stroke="#c2aaff" stroke-opacity=".75" fill="#101e34"/><rect x="20" y="162" width="260" height="70" rx="10" fill="#c2aaff" fill-opacity=".055"/>
+<text x="150" y="191" fill="#c2aaff" font-size="21" font-weight="700" text-anchor="middle">Context Bank</text>
+<text x="150" y="216" fill="#bed1e8" font-size="18" font-weight="400" text-anchor="middle">Select active history</text>
+<rect x="320" y="162" width="260" height="70" rx="10" stroke="#57e6bb" stroke-opacity=".75" fill="#101e34"/><rect x="320" y="162" width="260" height="70" rx="10" fill="#57e6bb" fill-opacity=".055"/>
+<text x="450" y="191" fill="#57e6bb" font-size="21" font-weight="700" text-anchor="middle">Validate reply</text>
+<text x="450" y="216" fill="#bed1e8" font-size="18" font-weight="400" text-anchor="middle">Commit in control loop</text>
+<rect x="20" y="272" width="260" height="70" rx="10" stroke="#52def5" stroke-opacity=".75" fill="#101e34"/><rect x="20" y="272" width="260" height="70" rx="10" fill="#52def5" fill-opacity=".055"/>
+<text x="150" y="301" fill="#52def5" font-size="21" font-weight="700" text-anchor="middle">Decoder</text>
+<text x="150" y="326" fill="#bed1e8" font-size="18" font-weight="400" text-anchor="middle">Propose actions</text>
+<rect x="320" y="272" width="260" height="70" rx="10" stroke="#ff93a6" stroke-opacity=".75" fill="#101e34"/><rect x="320" y="272" width="260" height="70" rx="10" fill="#ff93a6" fill-opacity=".055"/>
+<text x="450" y="301" fill="#ff93a6" font-size="21" font-weight="700" text-anchor="middle">Action guard</text>
+<text x="450" y="326" fill="#bed1e8" font-size="18" font-weight="400" text-anchor="middle">Hold or deliver</text>
+<path d="M150 122v35m-6 -7 6 7 6 -7" fill="none" stroke="#52def5" stroke-width="2" />
+<path d="M150 232v35m-6 -7 6 7 6 -7" fill="none" stroke="#c2aaff" stroke-width="2" />
+<path d="M450 122v35m-6 -7 6 7 6 -7" fill="none" stroke="#ffcf70" stroke-width="2" />
+<path d="M280 87h35" fill="none" stroke="#ffcf70" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M308 81l7 6 -7 6" fill="none" stroke="#ffcf70" stroke-width="2" />
+<path d="M280 307h35" fill="none" stroke="#52def5" stroke-width="2" />
+<path d="M308 301l7 6 -7 6" fill="none" stroke="#52def5" stroke-width="2" />
+<path d="M320 197h-35m7 -6 -7 6 7 6" fill="none" stroke="#57e6bb" stroke-width="2" />
+<path d="M450 342v25m-6 -7 6 7 6 -7" fill="none" stroke="#57e6bb" stroke-width="2" />
+<text x="300" y="395" fill="#57e6bb" font-size="18" font-weight="700" text-anchor="middle">ACK → candidates for later review</text>
+<text x="300" y="423" fill="#bed1e8" font-size="16" font-weight="400" text-anchor="middle">Dashed arrow = request without waiting</text>
+</svg>

@@ -9,6 +9,8 @@
 
 <p align="center"><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a></p>
 
+> **Fork guide** · [Follow one clue through a task switch and back](docs/task-context.md) — an illustrated walkthrough of a separate experimental prototype.
+
 <p align="center">
   <a href="docs/teaser.jpg"><img src="docs/teaser.jpg" width="100%" alt="Lumine 2: real-time generalist agent completing full-length AAA games"></a>
 </p>

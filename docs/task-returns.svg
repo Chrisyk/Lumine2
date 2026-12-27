@@ -1,0 +1,16 @@
+<svg width="900" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 335" role="img" aria-label="Correct returns per 100 tasks. Burst zero, held nine, independent sessions one hundred." font-family="DejaVu Sans, sans-serif">
+<rect width="600" height="335" rx="16" fill="#081226"/>
+<text x="28" y="44" fill="#eff6ff" font-size="22" font-weight="bold">Correct returns per 100 tasks</text>
+<text x="28" y="94" fill="#d7e3f4" font-size="19">One session · burst</text>
+<text x="572" y="94" text-anchor="end" fill="#ffcf70" font-size="20" font-weight="bold">0/100</text>
+<rect x="28" y="108" width="544" height="18" rx="5" fill="#233650"/>
+<rect x="28" y="108" width="0.0" height="18" rx="5" fill="#ffcf70"/>
+<text x="28" y="180" fill="#d7e3f4" font-size="19">One session · time to confirm</text>
+<text x="572" y="180" text-anchor="end" fill="#52def5" font-size="20" font-weight="bold">9/100</text>
+<rect x="28" y="194" width="544" height="18" rx="5" fill="#233650"/>
+<rect x="28" y="194" width="48.96" height="18" rx="5" fill="#52def5"/>
+<text x="28" y="266" fill="#d7e3f4" font-size="19">Twelve separate sessions</text>
+<text x="572" y="266" text-anchor="end" fill="#57e6bb" font-size="20" font-weight="bold">100/100</text>
+<rect x="28" y="280" width="544" height="18" rx="5" fill="#233650"/>
+<rect x="28" y="280" width="544.0" height="18" rx="5" fill="#57e6bb"/>
+</svg>
