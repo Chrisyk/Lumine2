@@ -36,7 +36,13 @@ The research goal is to distill observed actions and independently verified outc
 
 ## Evidence and checks
 
-Separate CPU mechanism tests, native model behavior and gameplay outcomes. Compare matched runs with rules on and off, then separately with procedures on and off. Report committed transitions, false switches, reviews saved, correct actions actually delivered, independently measured outcomes and side effects. The matched native comparison with Context Backfill enabled and disabled remains open.
+Separate CPU mechanism tests, native model behavior and gameplay outcomes. Compare matched runs with rules on and off, then separately with procedures on and off. Report committed transitions, false switches, reviews saved, correct actions actually delivered, independently measured outcomes and side effects.
+
+An offline native study tested whether Context Backfill helped recover a hidden target’s direction after a delayed switch to B. The benchmark required empty confirmed B history throughout 13 decisions. Backfill supplied the cue for four decisions. On decisions 5–13, decoder inputs and replies were identical across the three delayed conditions in all 108 matched comparisons. More blank frames cannot establish cue-based recovery time. It remains unknown.
+
+Before native tests, trace actual decoder inputs for every scored decision in a small matched CPU example. Follow cue expiry and history eviction. Identify what evidence can still change the choice. Confirm only eligible, acknowledged turns with truthful, explicit task ownership. Keep temporary images and held proposals out of confirmed history. Earlier confirmation can cut cue exposure short. A retained reply can repeat a mistake. Test independent recovery with fresh evidence or directional feedback. Balance mirrored controls, report held proposals separately from eligible actions and count misses as unrecovered.
+
+Run the smallest authorized test that answers the question within safety and permission limits. Keep unrelated workloads and optional reviews off the critical path. Report purpose, design and results in order. Share recorded observations promptly with deviations. Explain how weak calibration limits interpretation. Assess formal validity separately from any later teardown failure.
 
 See [terminology](docs/terminology.md) and [the offline implementation](server/sash/continuous/) for review and routing (`reader.py`, `supervisor.py`, `fsm.py`), task history (`bank.py`, `history.py`) and Backfill (`recovery.py`). Run the [CPU tests](server/tests/continuous/) from the repository root with Pillow installed.
 
