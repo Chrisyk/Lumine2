@@ -12,7 +12,7 @@ Every roadmap must address the Orca dependency, server-side transitions and Beha
 
 Keep the current reasoning Supervisor. A separately dispatched Orca Codex worker exchanges files asynchronously through an injected reviewer interface. The offline server allows one review in flight. Defer removing Orca until useful play and dynamic transitions have been demonstrated.
 
-Lumine alone generates gameplay inputs. It keeps decoding in the current finite state machine (FSM) state while the Supervisor thinks. The previous task can still guide actions on a changed screen. Independent local safety checks gate delivery, and a review cannot expand permissions.
+Lumine alone generates gameplay inputs. It keeps decoding in the current finite state machine (FSM) state while the Supervisor thinks. The previous task can still guide actions on a changed screen. Independent local safety checks gate delivery, and a review cannot expand permissions. In live play the server does not hold or change Lumine's inputs. Local safety checks gate delivery only in offline tests. An emergency stop may end a run.
 
 ## Server-side transitions
 
